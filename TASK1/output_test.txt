@@ -1,0 +1,176 @@
+File opened Successfully
+Test Case:Normal Input
+Sample ID:SAMPLE-0001
+Observed:Reading is within threshold
+Expected:Reading is within threshold
+Result:PASS
+Evidence:Sample ID SAMPLE-0001
+
+Test Case:Normal Input
+Sample ID:SAMPLE-0002
+Observed:Reading is within threshold
+Expected:Reading is within threshold
+Result:PASS
+Evidence:Sample ID SAMPLE-0002
+
+Test Case:Constraint Violation
+Sample_ID:SAMPLE-0003
+Observed:Threshold exceeded
+Expected:Threshold exceeded
+Result:PASS
+Evidence:Sample ID SAMPLE-0003
+
+Test Case:Constraint Violation
+Sample_ID:SAMPLE-0004
+Observed:Threshold exceeded
+Expected:Threshold exceeded
+Result:PASS
+Evidence:Sample ID SAMPLE-0004
+
+Test Case:Normal Input
+Sample ID:SAMPLE-0005
+Observed:Reading is within threshold
+Expected:Reading is within threshold
+Result:PASS
+Evidence:Sample ID SAMPLE-0005
+
+Test Case:Normal Input
+Sample ID:SAMPLE-0006
+Observed:Reading is within threshold
+Expected:Reading is within threshold
+Result:PASS
+Evidence:Sample ID SAMPLE-0006
+
+Test Case:Constraint Violation
+Sample_ID:SAMPLE-0007
+Observed:Threshold exceeded
+Expected:Threshold exceeded
+Result:PASS
+Evidence:Sample ID SAMPLE-0007
+
+Test Case:Constraint Violation
+Sample_ID:SAMPLE-0008
+Observed:Threshold exceeded
+Expected:Threshold exceeded
+Result:PASS
+Evidence:Sample ID SAMPLE-0008
+
+Test Case:Constraint Violation
+Sample_ID:SAMPLE-0009
+Observed:Threshold exceeded
+Expected:Threshold exceeded
+Result:PASS
+Evidence:Sample ID SAMPLE-0009
+
+Test Case:Normal Input
+Sample ID:SAMPLE-0010
+Observed:Reading is within threshold
+Expected:Reading is within threshold
+Result:PASS
+Evidence:Sample ID SAMPLE-0010
+
+Test Case:Normal Input
+Sample ID:SAMPLE-0011
+Observed:Reading is within threshold
+Expected:Reading is within threshold
+Result:PASS
+Evidence:Sample ID SAMPLE-0011
+
+Test Case:Constraint Violation
+Sample_ID:SAMPLE-0012
+Observed:Threshold exceeded
+Expected:Threshold exceeded
+Result:PASS
+Evidence:Sample ID SAMPLE-0012
+
+Test Case:Normal Input
+Sample ID:SAMPLE-0013
+Observed:Reading is within threshold
+Expected:Reading is within threshold
+Result:PASS
+Evidence:Sample ID SAMPLE-0013
+
+Test Case:Constraint Violation
+Sample_ID:SAMPLE-0014
+Observed:Threshold exceeded
+Expected:Threshold exceeded
+Result:PASS
+Evidence:Sample ID SAMPLE-0014
+
+Test Case:Constraint Violation
+Sample_ID:SAMPLE-0015
+Observed:Threshold exceeded
+Expected:Threshold exceeded
+Result:PASS
+Evidence:Sample ID SAMPLE-0015
+
+Test Case:Normal Input
+Sample ID:SAMPLE-0016
+Observed:Reading is within threshold
+Expected:Reading is within threshold
+Result:PASS
+Evidence:Sample ID SAMPLE-0016
+
+Test Case:Normal Input
+Sample ID:SAMPLE-0017
+Observed:Reading is within threshold
+Expected:Reading is within threshold
+Result:PASS
+Evidence:Sample ID SAMPLE-0017
+
+Test Case:Constraint Violation
+Sample_ID:SAMPLE-0018
+Observed:Threshold exceeded
+Expected:Threshold exceeded
+Result:PASS
+Evidence:Sample ID SAMPLE-0018
+
+Test Case:Constraint Violation
+Sample_ID:SAMPLE-0019
+Observed:Threshold exceeded
+Expected:Threshold exceeded
+Result:PASS
+Evidence:Sample ID SAMPLE-0019
+
+Test Case:Normal Input
+Sample ID:SAMPLE-0020
+Observed:Reading is within threshold
+Expected:Reading is within threshold
+Result:PASS
+Evidence:Sample ID SAMPLE-0020
+
+Test Case:Constraint Violation
+Sample_ID:SAMPLE-0021
+Observed:Threshold exceeded
+Expected:Threshold exceeded
+Result:PASS
+Evidence:Sample ID SAMPLE-0021
+
+Test Case:Normal Input
+Sample ID:SAMPLE-0022
+Observed:Reading is within threshold
+Expected:Reading is within threshold
+Result:PASS
+Evidence:Sample ID SAMPLE-0022
+
+Test Case:Constraint Violation
+Sample_ID:SAMPLE-0023
+Observed:Threshold exceeded
+Expected:Threshold exceeded
+Result:PASS
+Evidence:Sample ID SAMPLE-0023
+
+Test Case:Constraint Violation
+Sample_ID:SAMPLE-0024
+Observed:Threshold exceeded
+Expected:Threshold exceeded
+Result:PASS
+Evidence:Sample ID SAMPLE-0024
+
+Test Case:Missing or Empty input
+Sample ID:SAMPLE-025
+Observed:Missing status field detected
+Expected:Missing field detected
+Result:PASS
+Evidence:Sample ID SAMPLE-025
+

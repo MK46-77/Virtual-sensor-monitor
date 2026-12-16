@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Reading within threshold,Reading within threshold,PASS ,SAMPLE-0001
+T02,Missing or empty input,Missing sensor field detected,Missing sensor field detected,PASS,SAMPLE-0025
+T03,Constraint violation,Reading exceeds threshold,Reading exceeds threshold,PASS,SAMPLE-0004

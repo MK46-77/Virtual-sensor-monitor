@@ -1,0 +1,225 @@
+File opened Successfully
+
+Sample: SAMPLE-0001
+Timestamp:2026-01-01T08:00:00Z
+Sensor:voltage
+Sensor value:42.00 V
+Allowed threshold:60.00 V
+Status:open
+Reading is within threshold.
+Exceeded limit count:0
+
+Sample: SAMPLE-0002
+Timestamp:2026-01-01T09:00:00Z
+Sensor:current
+Sensor value:14.00 A
+Allowed threshold:57.00 A
+Status:open
+Reading is within threshold.
+Exceeded limit count:0
+
+Sample: SAMPLE-0003
+Timestamp:2026-01-01T10:00:00Z
+Sensor:temperature
+Sensor value:71.00  °C
+Allowed threshold:56.00  °C
+Status:pending
+WARNING:Threshold exceeded!
+Exceeded limit count:1
+
+Sample: SAMPLE-0004
+Timestamp:2026-01-01T11:00:00Z
+Sensor:voltage
+Sensor value:87.00 V
+Allowed threshold:48.00 V
+Status:pending
+WARNING:Threshold exceeded!
+Exceeded limit count:2
+
+Sample: SAMPLE-0005
+Timestamp:2026-01-01T12:00:00Z
+Sensor:temperature
+Sensor value:17.00  °C
+Allowed threshold:48.00  °C
+Status:closed
+Reading is within threshold.
+Exceeded limit count:2
+
+Sample: SAMPLE-0006
+Timestamp:2026-01-01T13:00:00Z
+Sensor:temperature
+Sensor value:25.00  °C
+Allowed threshold:57.00  °C
+Status:closed
+Reading is within threshold.
+Exceeded limit count:2
+
+Sample: SAMPLE-0007
+Timestamp:2026-01-01T14:00:00Z
+Sensor:temperature
+Sensor value:82.00  °C
+Allowed threshold:59.00  °C
+Status:pending
+WARNING:Threshold exceeded!
+Exceeded limit count:3
+
+Sample: SAMPLE-0008
+Timestamp:2026-01-01T15:00:00Z
+Sensor:current
+Sensor value:59.00 A
+Allowed threshold:42.00 A
+Status:pending
+WARNING:Threshold exceeded!
+Exceeded limit count:4
+
+Sample: SAMPLE-0009
+Timestamp:2026-01-01T16:00:00Z
+Sensor:voltage
+Sensor value:73.00 V
+Allowed threshold:50.00 V
+Status:closed
+WARNING:Threshold exceeded!
+Exceeded limit count:5
+
+Sample: SAMPLE-0010
+Timestamp:2026-01-01T17:00:00Z
+Sensor:current
+Sensor value:22.00 A
+Allowed threshold:40.00 A
+Status:closed
+Reading is within threshold.
+Exceeded limit count:5
+
+Sample: SAMPLE-0011
+Timestamp:2026-01-01T18:00:00Z
+Sensor:voltage
+Sensor value:36.00 V
+Allowed threshold:51.00 V
+Status:open
+Reading is within threshold.
+Exceeded limit count:5
+
+Sample: SAMPLE-0012
+Timestamp:2026-01-01T19:00:00Z
+Sensor:voltage
+Sensor value:74.00 V
+Allowed threshold:57.00 V
+Status:open
+WARNING:Threshold exceeded!
+Exceeded limit count:6
+
+Sample: SAMPLE-0013
+Timestamp:2026-01-01T20:00:00Z
+Sensor:current
+Sensor value:9.00 A
+Allowed threshold:57.00 A
+Status:open
+Reading is within threshold.
+Exceeded limit count:6
+
+Sample: SAMPLE-0014
+Timestamp:2026-01-01T21:00:00Z
+Sensor:voltage
+Sensor value:56.00 V
+Allowed threshold:51.00 V
+Status:pending
+WARNING:Threshold exceeded!
+Exceeded limit count:7
+
+Sample: SAMPLE-0015
+Timestamp:2026-01-01T22:00:00Z
+Sensor:temperature
+Sensor value:73.00  °C
+Allowed threshold:40.00  °C
+Status:pending
+WARNING:Threshold exceeded!
+Exceeded limit count:8
+
+Sample: SAMPLE-0016
+Timestamp:2026-01-01T23:00:00Z
+Sensor:voltage
+Sensor value:19.00 V
+Allowed threshold:54.00 V
+Status:pending
+Reading is within threshold.
+Exceeded limit count:8
+
+Sample: SAMPLE-0017
+Timestamp:2026-01-02T00:00:00Z
+Sensor:temperature
+Sensor value:6.00  °C
+Allowed threshold:41.00  °C
+Status:closed
+Reading is within threshold.
+Exceeded limit count:8
+
+Sample: SAMPLE-0018
+Timestamp:2026-01-02T01:00:00Z
+Sensor:current
+Sensor value:72.00 A
+Allowed threshold:51.00 A
+Status:pending
+WARNING:Threshold exceeded!
+Exceeded limit count:9
+
+Sample: SAMPLE-0019
+Timestamp:2026-01-02T02:00:00Z
+Sensor:temperature
+Sensor value:54.00  °C
+Allowed threshold:53.00  °C
+Status:closed
+WARNING:Threshold exceeded!
+Exceeded limit count:10
+
+Sample: SAMPLE-0020
+Timestamp:2026-01-02T03:00:00Z
+Sensor:voltage
+Sensor value:26.00 V
+Allowed threshold:52.00 V
+Status:closed
+Reading is within threshold.
+Exceeded limit count:10
+
+Sample: SAMPLE-0021
+Timestamp:2026-01-02T04:00:00Z
+Sensor:temperature
+Sensor value:92.00  °C
+Allowed threshold:52.00  °C
+Status:open
+WARNING:Threshold exceeded!
+Exceeded limit count:11
+
+Sample: SAMPLE-0022
+Timestamp:2026-01-02T05:00:00Z
+Sensor:current
+Sensor value:35.00 A
+Allowed threshold:50.00 A
+Status:pending
+Reading is within threshold.
+Exceeded limit count:11
+
+Sample: SAMPLE-0023
+Timestamp:2026-01-02T06:00:00Z
+Sensor:current
+Sensor value:52.00 A
+Allowed threshold:41.00 A
+Status:pending
+WARNING:Threshold exceeded!
+Exceeded limit count:12
+
+Sample: SAMPLE-0024
+Timestamp:2026-01-02T07:00:00Z
+Sensor:temperature
+Sensor value:85.00  °C
+Allowed threshold:52.00  °C
+Status:pending
+WARNING:Threshold exceeded!
+Exceeded limit count:13
+
+Sample:SAMPLE-0025
+Timestamp:2026-01-01T25:00:00Z
+Sensor:' '
+Sensor value:45.00
+Allowed threshold:44.00
+Status:Pending
+WARNING:Missing Field Noticed!
